@@ -140,7 +140,7 @@ Your buyers now ask ChatGPT, Perplexity, Claude, and Google's AI Overviews which
 
 That changes the fractional CMO job in three ways.
 
-1. **Visibility in AI answers becomes a pipeline metric.** A modern fractional CMO checks what AI assistants say about your company and your category, then fixes the gaps with structured content, entity building, and mentions on the sites those assistants trust. We call this [AI visibility and generative search optimization](/services/#visibility).
+1. **Visibility in AI answers becomes a pipeline metric.** A modern fractional CMO checks what AI assistants say about your company and your category, then fixes the gaps with structured content, entity building, and mentions on the sites those assistants trust. We call this [AI visibility and generative search optimization](/services/#visibility), and we lay out the steps in [How to Get Recommended by ChatGPT](/get-recommended-by-chatgpt/).
 2. **The MQL loses its job as the scoreboard.** Buyers who arrive already decided don't download three ebooks first. We explain why in [The MQL Was Always a Fiction](/blog/why-mqls-dont-work/).
 3. **A fractional CMO can build the tools a lean team can't afford to buy.** Last year I needed an attribution model. The tools I'd used before cost around $30,000 a year. I built one in a Google Sheet with Claude in about two hours, and the board was happy with it. It worked because I knew the logic, and the AI handled the assembly. That's the pattern behind the [AI workflows we build](/services/#systems): they live in your stack, run on your data, and stay with you.
 
@@ -152,6 +152,6 @@ So the bar has moved. In 2026 a fractional CMO has to get you into the AI answer
 
 Tangyslice Collective is a fractional CMO and AI-native marketing consultancy for lean B2B technology companies, founded in 2026 by Frank Days and Tim Dailey. Before Tangyslice, I was CMO at Aerospike and SVP of Marketing at EDB. Tim was VP of Web Strategy at Citizens Bank and led digital marketing at Aerospike and EDB. Between us, that's more than 40 years of marketing at fast-growing tech companies.
 
-Our [fractional CMO engagement](/services/#cmo) is embedded leadership: we own the marketing function, align the team and vendors, and report to the board. Alongside it we build the things that keep working after we leave: AI search visibility, AI workflows, and dark-funnel demand programs. The [manifesto](/manifesto/) explains why we think the old model is finished.
+Our [fractional CMO engagement](/services/#cmo) is embedded leadership: we own the marketing function, align the team and vendors, and report to the board. Alongside it we build the things that keep working after we leave: AI search visibility, AI workflows, [dark-funnel demand programs](/services/#demand), and [customer advocacy](/services/#advocacy). The [manifesto](/manifesto/) explains why we think the old model is finished.
 
 We're a fit for lean SMB tech companies whose pipeline slowed even though spend didn't. We're a poor fit for enterprises with large in-house teams, PE-backed companies with complex procurement, and anyone who measures success by MQL volume.

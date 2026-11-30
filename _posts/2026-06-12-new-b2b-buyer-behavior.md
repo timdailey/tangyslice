@@ -47,7 +47,7 @@ The modern B2B research process runs in a consistent sequence. Understanding eac
 
 **AI query first.** The research starts with an AI assistant. ChatGPT, Perplexity, and Claude now field the questions that used to go to Google: what are the best options for X, who are the main vendors in Y space, what should I know about Z before buying. The buyer gets a synthesized overview in minutes. If you don't appear in that answer, you don't enter the consideration set.
 
-**Peer community second.** After the AI gives them the landscape, they go looking for unfiltered opinions. Slack communities, Reddit threads, LinkedIn conversations, private forums: wherever the people who have already bought something like what you sell are talking candidly about their experience. This is the trust layer that vendor content cannot replicate.
+**Peer community second.** After the AI gives them the landscape, they go looking for unfiltered opinions. Slack communities, Reddit threads, LinkedIn conversations, private forums: wherever [the people who have already bought something like what you sell](/services/#advocacy) are talking candidly about their experience. This is the trust layer that vendor content cannot replicate.
 
 **Review platform third.** G2, Capterra, and similar platforms get checked for pattern confirmation. Not to discover vendors (that happened in step one) but to look for consistent complaints, implementation patterns, and the gap between what a vendor claims and what buyers actually experienced.
 
@@ -81,7 +81,7 @@ Trust with the research-first buyer is built before they contact you, in the cha
 
 **Point of view.** The buyer checks LinkedIn and peer communities partly to see whether you have a perspective worth engaging with. A consistent, expressed point of view on how your market works, one that matches what they've already heard from peers, confirms credibility. The absence of one confirms nothing.
 
-**[AI visibility](/services/#visibility) in the right places.** Showing up in AI-generated answers when buyers are forming their consideration set is no longer optional for B2B companies in competitive categories. If the AI assistant summarizing your space does not mention you, you are not in the early research.
+**[AI visibility](/services/#visibility) in the right places.** [Showing up in AI-generated answers](/get-recommended-by-chatgpt/) when buyers are forming their consideration set is no longer optional for B2B companies in competitive categories. If the AI assistant summarizing your space does not mention you, you are not in the early research.
 
 **Peer presence in the [dark funnel](/services/#demand).** The community thread where someone asks for a vendor recommendation is worth more than most paid campaigns. Getting mentioned organically in the places your buyers trust requires being genuinely present in those spaces over time, not launching a one-off community seeding effort.
 
@@ -89,4 +89,4 @@ The buyer who already knows what they want is not harder to sell to. They're eas
 
 If your best sales conversations start with buyers who already know your positioning, that's not luck. It's a model worth building deliberately.
 
-The research phase is where that model gets built: the AI queries, the peer communities, the review platforms, the LinkedIn signal. Tangyslice helps lean tech companies show up in those places before first contact. If you want to understand what that looks like for your market, [let's talk](/contact/).
+The research phase is where that model gets built: the AI queries, the peer communities, the review platforms, the LinkedIn signal. Tangyslice helps lean tech companies show up in those places before first contact, often as part of a [fractional CMO engagement](/fractional-cmo/). If you want to understand what that looks like for your market, [let's talk](/contact/).

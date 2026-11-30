@@ -85,7 +85,7 @@ HubSpot does not make more money when your pipeline closes. It makes more money 
 
 ## What a real demand signal looks like
 
-A real demand signal in 2026 looks different from a form fill. It looks like [a buyer who found you through an AI search result](/blog/new-b2b-buyer-behavior/) and arrived already knowing your positioning. It looks like a referral from a peer community where your name came up without prompting. It looks like a sales call where the prospect has already read your case studies and is asking about implementation timelines, not product basics.
+A real demand signal in 2026 looks different from a form fill. It looks like [a buyer who found you through an AI search result](/blog/new-b2b-buyer-behavior/) and arrived already knowing your positioning. It looks like a referral from a peer community where your name came up without prompting. It looks like a sales call where the prospect has already read your [customer stories](/services/#advocacy) and is asking about implementation timelines, not product basics.
 
 None of these show up in a traditional MQL dashboard. Most of them never fill out a form. They live in the [dark funnel](/services/#demand) — the channels where B2B buying decisions actually form, invisible to legacy attribution models and uncountable in the metrics the complex built to track them.
 
