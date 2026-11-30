@@ -147,7 +147,7 @@ List the specific things you do in words a buyer would use, and attach evidence 
 
 Compare two ways of describing the same service. "We build custom AI workflows for targeting, lead intelligence, and content production" is true and gives a model nothing to repeat. "We build eight named agents, here's what each one does, and here's a client whose pipeline grew 40%" gives it three things. The second version is the one that shows up in answers.
 
-AI tools are also candid about what's missing. Ask one about a company whose site lists services but no case studies, and it will often say the claims "don't independently establish client results." That's the gap to close. If you have case studies, publish them with numbers. If you have a process, name its steps. If you build things, show them. If you can publish a starting price, AI tools will quote it.
+AI tools are also candid about what's missing. Ask one about a company whose site lists services but no case studies, and it will often say the claims "don't independently establish client results." That's the gap to close. If you have case studies, publish them with numbers. Happy customers who'll talk publicly are the fastest source, which is why we treat [customer advocacy](/services/#advocacy) as an AI visibility channel too. If you have a process, name its steps. If you build things, show them. If you can publish a starting price, AI tools will quote it.
 
 ## Step 6: Are you on the lists AI search tools read?
 
@@ -158,7 +158,7 @@ In order of effort:
 1. **Directories and marketplaces.** Create or complete profiles on the platforms the tools cite for your category (for fractional CMOs, GoFractional and Clutch) using your one-sentence description.
 2. **Roundup pitches.** Email the authors of the lists the tools cite. Lead with what makes you different from the firms already listed, not with a request for a link.
 3. **Your own comparison page.** Firm-written "10 firms compared" posts are among the most-cited sources in some B2B categories. You can publish one too. Be honest, state your criteria, include real competitors, and disclose that you wrote it.
-4. **Founder posts and community answers.** LinkedIn posts and Reddit threads are frequent sources for B2B questions, and people with a public point of view get named. Answer real questions, and link only where it truly helps.
+4. **Founder posts and community answers.** LinkedIn posts and Reddit threads are frequent sources for B2B questions (the same [dark-funnel channels](/services/#demand) where buyers compare notes), and people with a public point of view get named. Answer real questions, and link only where it truly helps.
 
 ## Step 7: How often should you retest?
 

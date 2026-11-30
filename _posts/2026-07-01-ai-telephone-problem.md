@@ -24,13 +24,13 @@ That's the loop we've already entered. And the strange part isn't that it's happ
 
 ## How we got here
 
-Content marketing was always a volume game, long before AI entered the picture.
+Content marketing was always a volume game, long before AI entered the picture. (Outbound ran on the same logic, which is part of why [2023 was the last year the old playbook worked](/blog/2023-was-the-last-year-it-worked/).)
 
 Search engines rewarded publishing cadence. The companies that published more, more often, on more topics, tended to rank higher. Quality mattered at the margins. Volume mattered at the core. The incentive structure was baked in from the beginning.
 
 Then AI dropped the cost of producing content to somewhere near zero.
 
-The natural response was exactly what you'd expect: flood the zone. If publishing fifty posts a month was good, publishing five hundred was better. If an agency could deliver ten pieces of content for $5,000, an AI workflow could deliver a thousand for $500. The math was irresistible. The business case was airtight.
+The natural response was exactly what you'd expect: flood the zone. If publishing fifty posts a month was good, publishing five hundred was better. If [an agency](/blog/agency-saas-industrial-complex/) could deliver ten pieces of content for $5,000, an AI workflow could deliver a thousand for $500. The math was irresistible. The business case was airtight.
 
 What nobody paused to account for was where all that content goes.
 
@@ -92,7 +92,7 @@ Honest answer: unclear.
 
 There are things that could help. Models could be designed to weight primary sources more heavily, to prefer the peer-reviewed paper over the blog post that summarized it, to prefer the firsthand account over the AI article that paraphrased the account. Some researchers are working on this. It is technically difficult and commercially inconvenient.
 
-Original human voice could become a quality signal precisely because it becomes scarce. If the web floods with content that sounds a certain way — competent, complete, oddly similar — then the thing that sounds different might start to stand out. Idiosyncratic. Specific. Uncertain in the right places. There is a version of the future where genuine human perspective becomes the premium product it arguably always should have been.
+Original human voice could become a quality signal precisely because it becomes scarce. If the web floods with content that sounds a certain way — competent, complete, oddly similar — then the thing that sounds different might start to stand out. Idiosyncratic. Specific. Uncertain in the right places. There is a version of the future where genuine human perspective becomes the premium product it arguably always should have been. AI search tools already lean that way: they tend to repeat specific, first-hand claims and skip generic ones, which is the core of our guide to [getting recommended by ChatGPT and other AI search tools](/get-recommended-by-chatgpt/).
 
 Or the loop just keeps going.
 

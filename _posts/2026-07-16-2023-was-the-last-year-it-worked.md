@@ -61,6 +61,6 @@ Tearing that down meant writing off the spend and telling the board the strategy
 
 A slump means wait it out. A structural break means the old math doesn't compute anymore, no matter how patient you are.
 
-You don't fix this by tightening the same funnel. You fix it by building for how buyers actually research now: AI-visible content, tools that prove your thinking before a call ever happens, and a brand people trust enough to name when someone asks an AI who to call. That's the shift we build [fractional CMO engagements](/services/#cmo) around, and it's why we build [tools you own instead of tools you rent](/services/#visibility).
+You don't fix this by tightening the same funnel. You fix it by building for how buyers actually research now: [AI-visible content](/get-recommended-by-chatgpt/), tools that prove your thinking before a call ever happens, and a brand people trust enough to name when someone asks an AI who to call. That's the shift we build [fractional CMO engagements](/fractional-cmo/) around, and it's why we build [tools you own instead of tools you rent](/services/#systems).
 
 The leads that vanished weren't a bad quarter. They were the last signal that the old system was already gone.

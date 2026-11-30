@@ -415,14 +415,16 @@ h1, h2, h3,
 /* Dark surface text links */
 .surface--dark .text-link,
 .surface--dark .post-content a,
-.surface--dark .faq-a a {
+.surface--dark .faq-a a,
+.mani-youright a {
   color: var(--gold);
   text-decoration-color: rgba(232, 224, 204, 0.3);
 }
 
 .surface--dark .text-link:hover,
 .surface--dark .post-content a:hover,
-.surface--dark .faq-a a:hover {
+.surface--dark .faq-a a:hover,
+.mani-youright a:hover {
   color: var(--bg);
   text-decoration-color: var(--gold);
 }
