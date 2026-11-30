@@ -2286,6 +2286,12 @@ body {
   white-space: nowrap;
 }
 
+/* Tables whose row headers are full sentences (e.g. prompt lists) */
+.post-content .table-wrap-rows tbody th {
+  white-space: normal;
+  min-width: 14rem;
+}
+
 .post-content .table-note {
   font-family: var(--font-ui);
   font-size: var(--text-ui-sm);
