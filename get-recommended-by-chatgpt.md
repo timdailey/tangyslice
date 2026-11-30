@@ -9,8 +9,8 @@ permalink: /get-recommended-by-chatgpt/
 breadcrumb_parent: none
 toc_label: "In this guide"
 category: "Guide"
-date: 2026-12-01
-last_modified_at: 2026-12-01
+date: 2026-11-30
+last_modified_at: 2026-11-30
 author: tim-dailey
 read_time: 11
 cta_title: "Want to know what AI search says about your company?"
