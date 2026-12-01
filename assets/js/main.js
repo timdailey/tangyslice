@@ -329,3 +329,43 @@
 
   sections.forEach(function (s) { observer.observe(s); });
 })();
+
+
+/* ── Cookie consent banner ────────────────────────────────────────────────── */
+/* The Consent Mode default (set in base.html) depends on region; a choice
+   saved here overrides it on every later page view. */
+
+(function () {
+  const banner = document.getElementById('consent-banner');
+  if (!banner) return;
+  const KEY = 'ts_consent';
+  let saved = null;
+  try { saved = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
+
+  const clearGaCookies = function () {
+    const host = location.hostname.replace(/^www\./, '');
+    document.cookie.split(';').map(function (c) { return c.split('=')[0].trim(); })
+      .filter(function (n) { return n === '_ga' || n.indexOf('_ga_') === 0 || n === '_gid'; })
+      .forEach(function (n) {
+        [host, '.' + host, ''].forEach(function (d) {
+          document.cookie = n + '=; Max-Age=0; path=/' + (d ? '; domain=' + d : '');
+        });
+      });
+  };
+
+  const choose = function (value) {
+    try { localStorage.setItem(KEY, JSON.stringify({ analytics: value, ts: Date.now() })); } catch (e) {}
+    if (typeof gtag === 'function') gtag('consent', 'update', { analytics_storage: value });
+    if (value === 'denied') clearGaCookies();
+    banner.hidden = true;
+  };
+
+  banner.querySelectorAll('[data-consent]').forEach(function (btn) {
+    btn.addEventListener('click', function () { choose(btn.dataset.consent); });
+  });
+  document.querySelectorAll('[data-consent-open]').forEach(function (btn) {
+    btn.addEventListener('click', function () { banner.hidden = false; });
+  });
+
+  if (!saved) banner.hidden = false;
+})();
